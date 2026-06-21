@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.93.40.188
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1782037670278
+  login: 1782035945047
+money: '0'
+last-account-name: awaw17337
+logoutlocation:
+  world: a446c30e-cce9-448d-af41-cfe2500717cc
+  world-name: world
+  x: -23.43205879966947
+  y: 63.0
+  z: 44.30000001192093
+  yaw: -149.4005126953125
+  pitch: 58.34990692138672
+lastlocation:
+  world: 29104bd8-4b86-4674-8e0e-9cb07712a079
+  world-name: world
+  x: -1100.8053232791294
+  y: -52.0
+  z: -7.726059324513224
+  yaw: 121.9453125
+  pitch: 65.25

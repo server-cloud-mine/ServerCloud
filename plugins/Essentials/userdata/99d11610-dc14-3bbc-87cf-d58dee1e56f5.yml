@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1782024626795
+  login: 1782024521681
+money: '0'
+last-account-name: RajwaXD
+logoutlocation:
+  world: a446c30e-cce9-448d-af41-cfe2500717cc
+  world-name: world
+  x: -41.652416
+  y: 64.0
+  z: 57.42859
+  yaw: 135.4077606201172
+  pitch: 33.40252685546875
+lastlocation:
+  world: 1e32df7d-8d7b-4556-991c-d8e1eea5c547
+  world-name: world
+  x: 133.7778
+  y: 64.0
+  z: -998.99243
+  yaw: 168.490234375
+  pitch: 21.234542846679688
