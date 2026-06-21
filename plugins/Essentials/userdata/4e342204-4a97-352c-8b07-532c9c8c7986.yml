@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.59.166.165
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1781771066705
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781917837784
+  login: 1781917657652
+money: '0'
+last-account-name: Ask_lxlVC_05_07
+lastlocation:
+  world: 29104bd8-4b86-4674-8e0e-9cb07712a079
+  world-name: world
+  x: -63.47698554618972
+  y: 70.0
+  z: 559.3016436361298
+  yaw: -80.25018310546875
+  pitch: 15.750046730041504
+logoutlocation:
+  world: 29104bd8-4b86-4674-8e0e-9cb07712a079
+  world-name: world
+  x: -945.5428930995508
+  y: 66.0
+  z: -4.040079846687935
+  yaw: 173.39892578125
+  pitch: 46.65005111694336

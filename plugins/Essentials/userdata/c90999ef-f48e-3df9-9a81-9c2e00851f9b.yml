@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1782030673687
+  login: 1782029912737
+money: '0'
+last-account-name: SHIFAXP
+logoutlocation:
+  world: a446c30e-cce9-448d-af41-cfe2500717cc
+  world-name: world
+  x: -37.559074
+  y: 64.0
+  z: 58.11265
+  yaw: 170.85064697265625
+  pitch: 6.459808349609375
+lastlocation:
+  world: 1e32df7d-8d7b-4556-991c-d8e1eea5c547
+  world-name: world
+  x: 140.40053
+  y: 63.9375
+  z: -1004.9731
+  yaw: -159.93646240234375
+  pitch: 6.9742279052734375
